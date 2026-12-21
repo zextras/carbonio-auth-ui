@@ -124,8 +124,8 @@ importers:
         specifier: 1.0.4
         version: 1.0.4(@testing-library/dom@10.4.2)
       '@zextras/carbonio-ui-sdk':
-        specifier: 2.5.0
-        version: 2.5.0(typescript@5.9.3)
+        specifier: 2.6.0
+        version: 2.6.0(typescript@5.9.3)
       eslint:
         specifier: 8.57.1
         version: 8.57.1
@@ -2453,8 +2453,8 @@ packages:
   '@zextras/carbonio-ui-configs@1.0.4':
     resolution: {integrity: sha512-WVbOPU2BhUSbDX0DsdZgx6m4Zrq9Yfn5O/5hQlcYitsow07fa1S4V8EMDl2i7ACd5gCHP7qVDHfsh+9p0N0w5w==}
 
-  '@zextras/carbonio-ui-sdk@2.5.0':
-    resolution: {integrity: sha512-1FZMyBs2uc7GSwFt//RJUQu6zEwIQaOBo02ZxsRMp6irNl6rRCPnf/Y28E95Oc4kY2nNtDiMFX+9u4Abcuox4Q==}
+  '@zextras/carbonio-ui-sdk@2.6.0':
+    resolution: {integrity: sha512-O9ImR+Q1AmrfInXxZf++QLcyakWDuDOXqOE3REDGTOr7yoeoaaZCYADx46ZkB2qKBLzakNnY0YhOc7jCblVY3g==}
     engines: {node: v22, pnpm: '>=9'}
     hasBin: true
 
@@ -9526,7 +9526,7 @@ snapshots:
       - supports-color
       - svelte-eslint-parser
 
-  '@zextras/carbonio-ui-sdk@2.5.0(typescript@5.9.3)':
+  '@zextras/carbonio-ui-sdk@2.6.0(typescript@5.9.3)':
     dependencies:
       '@babel/core': 7.29.6
       '@svgr/webpack': 5.5.0
@@ -10309,14 +10309,14 @@ snapshots:
 
   css-loader@6.11.0(webpack@5.108.3(postcss@8.5.10)):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.10)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.10)
-      postcss-modules-scope: 3.2.1(postcss@8.5.10)
-      postcss-modules-values: 4.0.0(postcss@8.5.10)
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
+      postcss-modules-extract-imports: 3.1.0(postcss@8.5.35)
+      postcss-modules-local-by-default: 4.2.0(postcss@8.5.35)
+      postcss-modules-scope: 3.2.1(postcss@8.5.35)
+      postcss-modules-values: 4.0.0(postcss@8.5.35)
       postcss-value-parser: 4.2.0
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       webpack: 5.108.3(postcss@8.5.10)
 
@@ -11618,9 +11618,9 @@ snapshots:
     dependencies:
       safer-buffer: 2.1.2
 
-  icss-utils@5.1.0(postcss@8.5.10):
+  icss-utils@5.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
 
   ieee754@1.2.1: {}
 
@@ -12635,32 +12635,32 @@ snapshots:
       cosmiconfig: 9.0.2(typescript@5.9.3)
       jiti: 2.7.0
       postcss: 8.5.10
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       webpack: 5.108.3(postcss@8.5.10)
     transitivePeerDependencies:
       - typescript
 
-  postcss-modules-extract-imports@3.1.0(postcss@8.5.10):
+  postcss-modules-extract-imports@3.1.0(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
 
-  postcss-modules-local-by-default@4.2.0(postcss@8.5.10):
+  postcss-modules-local-by-default@4.2.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
       postcss-value-parser: 4.2.0
 
-  postcss-modules-scope@3.2.1(postcss@8.5.10):
+  postcss-modules-scope@3.2.1(postcss@8.5.35):
     dependencies:
-      postcss: 8.5.10
+      postcss: 8.5.35
       postcss-selector-parser: 7.2.1
 
-  postcss-modules-values@4.0.0(postcss@8.5.10):
+  postcss-modules-values@4.0.0(postcss@8.5.35):
     dependencies:
-      icss-utils: 5.1.0(postcss@8.5.10)
-      postcss: 8.5.10
+      icss-utils: 5.1.0(postcss@8.5.35)
+      postcss: 8.5.35
 
   postcss-selector-parser@7.2.1:
     dependencies:
